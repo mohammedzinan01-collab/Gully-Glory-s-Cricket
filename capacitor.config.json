@@ -1,0 +1,6 @@
+{
+  "appId": "com.yourname.gullyglory",
+  "appName": "Gully Glory",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
